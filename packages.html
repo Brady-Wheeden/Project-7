@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages & Pricing | Brady Wheeden Training</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Brady Wheeden Training</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="pricing">
+            <div class="container">
+                <h1>Choose the Package That Fits You Best</h1>
+                <p style="text-align: center; margin-bottom: 3rem;">Invest in your health with a plan designed for your
+                    success.</p>
+
+                <div class="pricing-grid">
+                    <!-- Starter Package -->
+                    <div class="pricing-card">
+                        <h2>Starter Package</h2>
+                        <p>Perfect if you want to dip your toes in.</p>
+                        <div class="price">$49.99</div>
+                        <ul class="features-list">
+                            <li>Initial assessment call</li>
+                            <li>Custom 4-week plan</li>
+                            <li>Email support</li>
+                        </ul>
+                        <a href="about.html" class="btn">Get Started</a>
+                    </div>
+
+                    <!-- Consistency Package -->
+                    <div class="pricing-card featured">
+                        <h2>Consistency Package</h2>
+                        <p>Best for steady progress.</p>
+                        <div class="price">$75<span style="font-size: 1rem; color: #64748b;">/month</span></div>
+                        <ul class="features-list">
+                            <li>Assessment + goal setting</li>
+                            <li>Custom monthly plan</li>
+                            <li>Weekly check-ins & form reviews</li>
+                            <li>Access to chat support</li>
+                        </ul>
+                        <a href="about.html" class="btn">Get Started</a>
+                    </div>
+
+                    <!-- Premium Package -->
+                    <div class="pricing-card">
+                        <h2>Premium Package</h2>
+                        <p>For maximum accountability.</p>
+                        <div class="price">$149.99<span style="font-size: 1rem; color: #64748b;">/month</span></div>
+                        <ul class="features-list">
+                            <li>Everything in Consistency Package</li>
+                            <li>Bi-weekly video check-ins</li>
+                            <li>Advanced nutrition strategy</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <a href="about.html" class="btn">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" style="background-color: #f1f5f9; padding: 4rem 0; text-align: center;">
+            <div class="container">
+                <h2>Testimonials</h2>
+                <blockquote style="font-size: 1.25rem; font-style: italic; max-width: 800px; margin: 0 auto;">
+                    "Since joining the program i've been able to lose over 20 pounds!"
+                </blockquote>
+                <cite style="display: block; margin-top: 1rem; font-weight: 600;">- Charles A. Bowen</cite>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Brady Wheeden Training. All rights reserved.</p>
+            <p>Designed by Brady Wheeden</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

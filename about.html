@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Brady Wheeden Training</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Brady Wheeden Training</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="images/3.png" alt="Brady Wheeden - Personal Trainer">
+                    </div>
+                    <div class="about-text">
+                        <h1>About Me</h1>
+                        <p style="margin-bottom: 1rem;">I’ve spent years studying strength training, running, and
+                            nutrition, and putting it into practice myself. From lifting in the gym to preparing for
+                            races, I’ve learned that success comes down to one simple principle: <strong>consistency >
+                                perfection</strong>.</p>
+                        <p>My mission is to help you build sustainable habits, not quick fixes. Whether your goal is to
+                            lift heavier, run farther, or simply feel better day-to-day, I’ll guide you with a program
+                            built just for you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" style="background-color: #f8fafc; padding-bottom: 4rem;">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Ready to Get Started?</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">Fill out the form below and let’s set up your free
+                    consultation.</p>
+
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="goal">Primary Goal</label>
+                        <select id="goal" name="goal">
+                            <option value="strength">Build Strength</option>
+                            <option value="running">Improve Running</option>
+                            <option value="nutrition">Nutrition Guidance</option>
+                            <option value="general">General Fitness</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Brady Wheeden Training. All rights reserved.</p>
+            <p>Designed by Brady Wheeden</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

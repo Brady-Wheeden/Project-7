@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brady Wheeden | Personal Training</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Brady Wheeden Training</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Get Stronger, Run Faster, Stay Consistent.</h1>
+                <p>Welcome to my training program! Whether you’re looking to build strength, improve your running, or
+                    take control of your nutrition, I create personalized plans that fit your lifestyle.</p>
+                <a href="about.html" class="btn">Start Your Journey</a>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <h2>What I Offer</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <img src="images/service1.png" alt="1:1 Training"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+                        <h3>1:1 Training</h3>
+                        <p>Tailored workouts built around your goals. Whether you have a full gym or just dumbbells, we
+                            make it work.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="images/service2.png" alt="Lifting & Nutrition Coaching"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+                        <h3>Lifting & Nutrition Coaching</h3>
+                        <p>Structured programs plus real-world nutrition guidance. No crash diets, just sustainable
+                            habits.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="images/service3.png" alt="Running Plans"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+                        <h3>Running Plans</h3>
+                        <p>Customized mileage, pacing, and recovery to help you hit your next PR, from 5K to Marathon.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Brady Wheeden Training. All rights reserved.</p>
+            <p>Designed by Brady Wheeden</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
